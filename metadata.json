@@ -1,0 +1,8 @@
+{
+  "name": "DACRUZ. Engine - Elite E-Commerce Terminal",
+  "description": "A high-end, futuristic streetwear e-commerce platform featuring advanced business intelligence, real-time tracking, and an elite administrative console.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
